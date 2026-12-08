@@ -17,6 +17,7 @@
 
 .navbar a {
     color: white;
+    text-decoration: none;
 }
 
 
@@ -28,37 +29,32 @@
 }
 
 .midden{
-    padding: 500px;
+    padding: 20px;
     margin: 0 auto;
+    background-color: #f4f6e9
+    
 }
 
-div img {
-    width: 250px;
-    height: 250px;
- 
-}
 
-div p{
-    background-color: #d9e9b5;
-    padding: 10px;
-    width: 250px;  
-    height: 25px; 
-    text-align: center;
+
+
+.special{
+    grid-column:  span 2 ;
+    grid-row:  span  2 ;
 }
 
 .special p{
   width: 500px;
     height: 75px;
-     grid-column: span 2;
-    grid-row: span 2;
- 
+ text-align: center;
+ align-items: center;
+ background-color: #d9e9b5;
      
 }
 .special img{
     width: 500px;
     height: 500px;
-    grid-column: span 2;
-    grid-row: span 2;
+    
 }
 
 
@@ -67,33 +63,41 @@ div p{
     
      display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 8px;
+    gap: 25px;
      max-width: 900px;
     margin: 0 auto;
-   
+   padding: 10px;
 }
 
 .product{
-   
-  display: flex;
-    flex-direction: row;
+   object-fit: cover;
+  display: block;
+   flex-direction: column;
    gap: 8px;
-   align-content: center;
-  margin: 0 auto;
-
+   align-items:  center;
+    margin: 0 auto;
     
+}
+
+.product p{
+    width: 250px;
+    height: 50px;
+    text-align: center;
+ align-items: center;
+ background-color: #d9e9b5;
 }
 
 
 
 .product img{
    
-     
+     width: 250px;
+     height: 250px;
    display: flex;
-    flex-direction: row;
+    flex-direction: column;
    gap: 8px;
-   align-content:  center;
-  margin: 0 auto;
+   align-items:  center;
+    margin: 0 auto;
     
 }
 
