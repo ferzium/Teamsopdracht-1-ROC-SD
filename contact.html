@@ -6,29 +6,81 @@
     <link rel="stylesheet" href="style.css">
     <title>Document</title>
     <style>
+    .para {
+    background: white;
+    width: 320px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px lightgray;
+    text-align: left;
+    }
+        button {
+            width: 150px;
+            padding: 10px;
+            background-color: lightpink;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        input[type="email"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            top: 120px;
+            padding-bottom: 10px;
+        }
+        
+        .header {
+        text-align: center;
+        }
+
+        .container {
+            display: flex;
+            width: 100%;
+        }
+
+        p {
+            max-width: 600px;
+            line-height: 1.6;
+        }
+        .tekstveld {
+            flex: 1;
+            padding: 10px;
+            background: white;
+        }
+
+        textarea {
+            height: 150px;
+            width: 100%;
+        }
+
+        main {
+            padding: 30px;
+        }
     </style>
 </head>
 <body>
-        <h1>Neem contact op</h1>
-        <h2>Openingstijden</h2>
-        <ul>
-            <li>Maandag - vrijdag: 12:00-17:00</li>
-            <li>Zaterdag: 10:00 - 17:00</li>
-        </ul>
-<form>
-        <label for="naam">Naam</label>
-        <input type="text" id="naam" name="Naam" required><br>
 
+    <div class="header">
+        <a href="Index.html">Home</a>
+        <a href="assortiment.html">Assortiment</a>
+        <div class="header-logo">
+        <img src="assets/media/NorasFloraLogo.png" alt="Nora's Flora Logo">
+    </div>
+    </div>
+
+    <h1>Neem contact op</h1>
+
+
+    <div class="container">
+<p>Heb je een vraag over onze bloemen, een bestelling of wil je gewoon effe hallo zeggen? We horen graag van je! Vul het contactformulier in of stuur ons een berichtje via e-mail of telefoon. Nora's Flora staat klaar om je te helpen met al je bloemige wensen.</p>
+    </div>
+
+    <div class="para">
         <label for="email">Email</label>
         <input type="email" id="email" name="Email" required><br>
-
-        <label for="phonenumber">Nummer</label>
-        <input type="tel" id="phonenumber" name="nummer"><br>
-
-        <label for="address">Adres</label>
-        <input type="text" id="address" name="Adres"><br>
-
-        <label for="message">Bericht</label>
         <textarea
         id="message"
         placeholder="Voer hier uw opmerking in"
@@ -36,8 +88,24 @@
         rows="4"
         cols="20">
         </textarea>
+    </div>
 
-        <button type="submit">Versturen</button>
+    <button type="submit">Versturen</button>
+
+    <div class="footer">
+        <p>
+            Email: contact@noraflora.com<br>
+            Telefoon: 06 12345678<br>
+            Adres: Zwolle, Pannenkoekendijk 420 B
+        </p>
+        <h3>Openingstijden</h3>
+        <p>
+            Ma - Vr : 12:00 - 17:00<br>
+            Zaterdag : 10:00 - 17:00
+        </p>
+
+    </div>
+
 </form>
 </body>
 </html>
